@@ -10,7 +10,7 @@ import {
   Smartphone,
 } from "lucide-react";
 
-const technologies = ["React Native", "Expo", "TypeScript", "Neon"];
+const technologies = ["React Native", "Expo", "TypeScript", "Supabase"];
 
 export default function Home() {
   return (
@@ -57,7 +57,7 @@ export default function Home() {
             </div>
           </div>
 
-          {/* Grocify hero visual */}
+          {/* VAQU hero visual */}
           <div className="relative mx-auto flex min-h-[470px] w-full max-w-[410px] items-center justify-center md:min-h-[530px]">
             <div className="pointer-events-none absolute inset-8 rounded-full bg-[#8b5cf6]/[0.12] blur-[100px]" />
 
@@ -72,8 +72,8 @@ export default function Home() {
 
             <div className="relative z-10 w-[220px] rotate-[-4deg] transition-transform duration-700 hover:rotate-0 md:w-[245px]">
               <Image
-                src="/projects/grocify/screenshots/list-dark.png"
-                alt="Grocify mobile grocery shopping list interface in dark mode"
+                src="/VAQU-PORTFOLIO-ASSETS/01-home-dark.png"
+                alt="VAQU messaging app home interface in dark mode"
                 width={483}
                 height={1020}
                 priority
@@ -88,7 +88,7 @@ export default function Home() {
                   <Smartphone size={17} />
                 </div>
                 <div>
-                  <p className="text-xs font-medium text-white">Grocify</p>
+                  <p className="text-xs font-medium text-white">VAQU</p>
                   <p className="mt-1 font-mono text-[9px] text-[#a5a1ad]">
                     MOBILE APPLICATION
                   </p>
@@ -142,9 +142,9 @@ export default function Home() {
           </div>
 
           <Link
-            href="/work/grocify"
+            href="/work/vaqu"
             className="group block"
-            aria-label="Explore the Grocify project"
+            aria-label="Explore the VAQU project"
           >
             <div className="relative overflow-hidden rounded-2xl border border-[#292631] bg-[#111016] p-5 transition-colors group-hover:border-[#a78bfa]/40 md:p-10">
               <div className="mb-8 flex items-center justify-between">
@@ -165,13 +165,13 @@ export default function Home() {
                   </div>
 
                   <h3 className="font-heading text-5xl font-semibold tracking-[-0.05em] md:text-7xl">
-                    Grocify<span className="text-accent">.</span>
+                    VAQU<span className="text-accent">.</span>
                   </h3>
 
                   <p className="mt-5 max-w-md text-sm leading-7 text-muted">
-                    A grocery shopping planner designed to make everyday
-                    shopping more organised. Plan your lists, track purchases,
-                    and stay on top of what you need.
+                    A mobile messaging app built for reliable everyday communication.
+                    Send direct messages, share voice notes and images, see
+                    read receipts, and stay connected with real-time updates.
                   </p>
 
                   <div className="mt-7 flex flex-wrap gap-2">
@@ -190,14 +190,14 @@ export default function Home() {
                   </div>
                 </div>
 
-                {/* Actual Grocify screenshots */}
+                {/* VAQU screenshots */}
                 <div className="relative mx-auto min-h-[540px] w-full max-w-[390px]">
                   <div className="pointer-events-none absolute inset-10 rounded-full bg-[#22c55e]/15 blur-[90px]" />
 
                   <div className="relative z-10 mx-auto w-[230px]">
                     <Image
-                      src="/projects/grocify/screenshots/list-dark.png"
-                      alt="Grocify grocery shopping list in dark mode"
+                      src="/VAQU-PORTFOLIO-ASSETS/01-home-dark.png"
+                      alt="VAQU messaging app home screen in dark mode"
                       width={483}
                       height={1020}
                       className="h-auto w-full drop-shadow-2xl"
@@ -207,8 +207,8 @@ export default function Home() {
 
                   <div className="absolute bottom-10 right-0 z-20 w-[145px]">
                     <Image
-                      src="/projects/grocify/screenshots/insights-light.png"
-                      alt="Grocify insights dashboard in light mode"
+                      src="/VAQU-PORTFOLIO-ASSETS/02-chat-light.png"
+                      alt="VAQU direct messaging interface in light mode"
                       width={483}
                       height={1020}
                       className="h-auto w-full drop-shadow-2xl"
