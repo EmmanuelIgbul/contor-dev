@@ -4,6 +4,7 @@ import Navbar from "@/components/Navbar";
 import {
   ArrowLeft,
   ArrowUpRight,
+  Download,
   CheckCircle2,
   ListChecks,
   ShoppingBasket,
@@ -25,11 +26,15 @@ const projects = {
     category: "MOBILE APPLICATION",
     tagline: "Stay connected. Keep conversations moving.",
     description:
-      "A mobile messaging application built for reliable everyday communication.",
+      "A real-time messaging app for direct conversations, voice notes, image sharing and everyday communication.",
     role: "Product Design & Full-Stack Mobile Development",
     platform: "Android",
     availability:
-      "Android build tested. Physical iPhone testing is still pending.",
+      "Production Android release available for download.",
+    releaseVersion: "1.0.0",
+    releaseSize: "99.64 MB",
+    downloadUrl: "https://github.com/EmmanuelIgbul/vaqu-android/releases/download/v1.0.0/VAQU-1.0.0.apk",
+    releaseUrl: "https://github.com/EmmanuelIgbul/vaqu-android/releases/tag/v1.0.0",
     technologies: [
       "React Native",
       "Expo",
@@ -37,12 +42,12 @@ const projects = {
       "Supabase",
     ],
     overview: [
-      "VAQU is a mobile messaging application designed to make everyday communication straightforward and dependable. It brings direct conversations and familiar messaging tools together in one experience.",
+      "VAQU is an Android-first mobile messaging app that brings essential communication features into one focused interface, with an emphasis on responsive interactions and dependable message handling.",
       "Users can send messages, see read receipts and unread counts, share voice messages and images, and access their contacts. Conversation features such as typing indicators and pinned messages make chats easier to follow.",
-      "The application also supports push notifications and offline message delivery, helping conversations remain useful when connectivity is interrupted.",
+      "Push notifications and an offline message queue help users stay connected when network conditions are unreliable. The app also includes account profiles, contact management and configurable settings.",
     ],
     technologyDescription:
-      "VAQU was built with React Native and Expo using TypeScript. Supabase provides the backend foundation for authentication, data and real-time application functionality.",
+      "Built with React Native, Expo and TypeScript, VAQU uses Supabase for authentication, database services and real-time functionality. The application also includes secure media handling, push notifications and message delivery support.",
     features: [
       {
         number: "01",
@@ -207,6 +212,10 @@ const projects = {
     role: "Product Design & Full-Stack Mobile Development",
     platform: "Android",
     availability: undefined,
+    releaseVersion: undefined,
+    releaseSize: undefined,
+    downloadUrl: undefined,
+    releaseUrl: undefined,
     technologies: [
       "React Native",
       "Expo",
@@ -388,6 +397,29 @@ export default async function ProjectPage({
               <p className="mt-6 max-w-xl text-base leading-8 text-[#a5a1ad] md:text-lg">
                 {project.tagline} {project.description}
               </p>
+
+              {project.downloadUrl && (
+                <div className="mt-8 flex flex-wrap items-center gap-4">
+                  <a
+                    href={project.downloadUrl}
+                    className="inline-flex items-center gap-2 rounded-full bg-[#a78bfa] px-6 py-3.5 text-sm font-semibold text-[#09090d] transition hover:-translate-y-0.5 hover:bg-[#b69cff]"
+                  >
+                    <Download size={17} />
+                    Download for Android
+                  </a>
+                  <a
+                    href={project.releaseUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 text-sm text-[#c7c2d0] transition hover:text-white"
+                  >
+                    View release <ArrowUpRight size={15} />
+                  </a>
+                  <p className="w-full font-mono text-[11px] text-[#77727f]">
+                    Android · v{project.releaseVersion} · {project.releaseSize}
+                  </p>
+                </div>
+              )}
             </div>
 
             <div className="flex flex-col gap-3 text-xs text-[#a5a1ad]">
